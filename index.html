@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827"><meta name="description" content="مذاكرتي - خطط مذاكرتك ونظم وقتك وتابع إنجازك">
+<title>مذاكرتي | خطط، ذاكر، انجح</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="#"><span class="brand-icon">✦</span> مذاكرتي</a><span class="tag">خطوتك الصغيرة تصنع فرقًا كبيرًا</span></header>
+<main class="wrap">
+<section class="hero"><div><p class="eyebrow">مساحتك للتركيز والإنجاز</p><h1>ذاكر بذكاء،<br><span>وخلّي النجاح عادتك.</span></h1><p class="muted">رتّب يومك، قسّم أهدافك، وشوف تقدمك خطوة بخطوة.</p></div><div class="hero-mark">📚</div></section>
+<section class="grid stats"><article class="stat"><span>مهام اليوم</span><strong id="totalTasks">0</strong></article><article class="stat"><span>المهام المكتملة</span><strong id="doneTasks">0</strong></article><article class="stat"><span>نسبة الإنجاز</span><strong id="progressText">0%</strong></article></section>
+<section class="grid main-grid">
+<div class="panel"><div class="section-head"><div><p class="eyebrow">خطتك اليومية</p><h2>قائمة المذاكرة</h2></div><span class="pill">🎯 ركّز على هدفك</span></div>
+<form id="taskForm" class="task-form"><input id="taskInput" placeholder="هتذاكر إيه النهارده؟" required maxlength="100"><input id="subjectInput" placeholder="المادة (اختياري)" maxlength="40"><input id="dateInput" type="date" aria-label="تاريخ المهمة"><button class="primary" type="submit">+ أضف مهمة</button></form>
+<div id="taskList" class="task-list"><div class="empty">لسه مفيش مهام.. ابدأ بأول هدف ليك ✨</div></div>
+</div>
+<aside class="panel timer-panel"><p class="eyebrow">جلسة تركيز</p><h2>مؤقّت بومودورو</h2><p class="muted">25 دقيقة تركيز، وبعدها راحة تستحقها.</p><div class="timer" id="timer">25:00</div><div class="timer-modes"><button class="mode active" data-min="25">تركيز</button><button class="mode" data-min="5">راحة قصيرة</button><button class="mode" data-min="15">راحة طويلة</button></div><div class="timer-actions"><button class="primary" id="startTimer">ابدأ</button><button class="secondary" id="resetTimer">إعادة</button></div><p class="timer-note" id="timerNote">كل دقيقة تركيز بتقرّبك من هدفك 💪</p></aside>
+</section>
+<section class="panel profile"><div class="section-head"><div><p class="eyebrow">خصص تجربتك</p><h2>بياناتك الدراسية</h2></div></div><div class="profile-fields"><label>نوع التعليم<select id="education"><option>عام</option><option>أزهري</option><option>لغات</option><option>دولي</option><option>جامعي</option></select></label><label>المرحلة<select id="stage"><option>ابتدائي</option><option>إعدادي</option><option>ثانوي</option><option>جامعي</option></select></label><label>الصف / الفرقة<input id="grade" placeholder="مثال: الصف الثاني الثانوي"></label></div><button class="secondary" id="saveProfile">حفظ البيانات</button><span id="profileNote" class="small-note"></span></section>
+<footer>صُنع بحب ❤️ لمستقبل مليان نجاح — مذاكرتي</footer>
+</main><script src="script.js"></script></body></html>
